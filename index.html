@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛍 My E-Commerce Store</h1>
+    <button onclick="openCart()">Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<div class="category-bar">
+    <button onclick="filterCategory('all')">All</button>
+    <button onclick="filterCategory('electronics')">Electronics</button>
+    <button onclick="filterCategory('fashion')">Fashion</button>
+    <button onclick="filterCategory('footwear')">Footwear</button>
+</div>
+
+<div id="productContainer" class="products"></div>
+
+<!-- Cart Sidebar -->
+<div id="cartSidebar" class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <p>Total: ₹<span id="total">0</span></p>
+    <button onclick="checkout()">Buy Now</button>
+    <button onclick="closeCart()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
